@@ -7,6 +7,6 @@ spec:
   version: v1
   metadata:
   - name: key
-    value: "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"
+    value: "YOUR_API_KEY"
   - name: model
     value: gpt-4.1-2025-04-14
